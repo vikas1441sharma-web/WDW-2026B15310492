@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #eef2f7;
+  padding: 20px;
+}
+
+.container {
+  max-width: 950px;
+  margin: auto;
+  background: white;
+  border: 2px solid #1e4a8a;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+header {
+  background: #17457e;
+  color: white;
+  padding: 16px 20px 10px;
+}
+
+header h1 {
+  font-size: 28px;
+}
+
+header h1 span {
+  font-weight: normal;
+  opacity: 0.8;
+}
+
+header p {
+  font-size: 13px;
+  margin-top: 6px;
+  opacity: 0.9;
+}
+
+nav {
+  background: #1b4f8a;
+  padding: 10px 20px;
+  display: flex;
+  gap: 22px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.product {
+  display: flex;
+  gap: 30px;
+  padding: 28px;
+  margin: 18px;
+  border: 1px solid #cfd8e3;
+  border-radius: 12px;
+  align-items: center;
+}
+
+.image-box {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* Laptop Drawing */
+.laptop {
+  text-align: center;
+}
+
+.screen {
+  width: 260px;
+  height: 165px;
+  background: #1e7ac2;
+  border: 7px solid #222;
+  border-radius: 6px;
+  position: relative;
+  overflow: hidden;
+  margin: auto;
+}
+
+.circle {
+  width: 130px;
+  height: 130px;
+  background: #5db9e8;
+  border-radius: 50%;
+  position: absolute;
+  left: 50%;
+  top: 45px;
+  transform: translateX(-50%);
+}
+
+.base {
+  width: 320px;
+  height: 18px;
+  background: #c9ced6;
+  margin: auto;
+  clip-path: polygon(8% 0, 92% 0, 100% 100%, 0 100%);
+}
+
+.details {
+  flex: 1;
+}
+
+.details h2 {
+  font-size: 26px;
+  color: #222;
+  margin-bottom: 6px;
+}
+
+.tagline {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.details h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.details ul {
+  list-style: none;
+  margin-bottom: 22px;
+}
+
+.details ul li {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 7px;
+}
+
+.details ul li::before {
+  content: "• ";
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.price {
+  color: #c62828;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+button {
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.buy {
+  background: #1565d8;
+}
+
+.cart {
+  background: #f59e0b;
+}
